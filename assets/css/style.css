@@ -2312,3 +2312,79 @@ body.post-page[data-reading-palette="woodland"] :is(.site-header, .site-footer, 
     font-size: 17px;
   }
 }
+
+/* Shared article typography, matching the All as Seen reading style. */
+body.post-page {
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-weight: 300;
+}
+body.post-page .article .prose {
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: clamp(20px, 1.85vw, 24px);
+  font-weight: 300;
+  line-height: 2.05;
+  letter-spacing: .025em;
+}
+body.post-page .article--reading {
+  --reading-column: min(760px, calc(100% - 48px));
+}
+body.post-page .article .prose > :is(p, h2, h3, .footnotes, blockquote, ul, ol, hr, table, pre),
+body.post-page .article :is(.tag-row, .article-end) {
+  width: min(760px, calc(100% - 48px));
+  margin-inline: auto;
+}
+body.post-page .article .prose :is(h2, h3, h4) {
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-weight: 400;
+}
+body.post-page .article .prose > h2 {
+  font-size: clamp(27px, 2.5vw, 32px);
+  line-height: 1.65;
+}
+body.post-page .article .prose > h3 {
+  font-size: clamp(24px, 2.15vw, 28px);
+  line-height: 1.65;
+}
+body.post-page .article :is(.article-header--standalone h1, .article-hero .article-hero__content h1) {
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: clamp(2rem, 5vw, 5rem);
+  font-weight: 300;
+}
+body.post-page .article .prose strong {
+  font-weight: 500;
+}
+body.post-page .article .prose > p:first-of-type::first-letter {
+  float: none;
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+body.post-page .article .prose > .footnotes {
+  font-family: inherit;
+  font-size: 18px;
+  line-height: 1.95;
+}
+@media (max-width: 700px) {
+  body.post-page .article .prose {
+    font-size: 20px;
+    line-height: 2;
+    letter-spacing: .015em;
+  }
+  body.post-page .article--reading {
+    --reading-column: calc(100% - 40px);
+  }
+  body.post-page .article .prose > :is(p, h2, h3, .footnotes, blockquote, ul, ol, hr, table, pre),
+  body.post-page .article :is(.tag-row, .article-end) {
+    width: calc(100% - 40px);
+  }
+  body.post-page .article .prose > .footnotes {
+    font-size: 17px;
+  }
+}
+@media (orientation: portrait) {
+  body.post-page .article :is(.article-header--standalone h1, .article-hero .article-hero__content h1) {
+    font-size: clamp(1.9rem, 7.5vw, 3.5rem);
+  }
+}
