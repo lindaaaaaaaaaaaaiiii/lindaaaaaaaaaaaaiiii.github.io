@@ -19,18 +19,18 @@ tags:
 
 了解大致背景的过程中，我梳理到的信息包括：
 
-Theranos的创始人Holmes曾试图改变血液检测行业，塑造自己作为科技创新代表人物的形象，最终却因技术造假与欺诈而声名狼藉。
+1\. Theranos的创始人Holmes曾试图改变血液检测行业，塑造自己作为科技创新代表人物的形象，最终却因技术造假与欺诈而声名狼藉。
 
-摄制组原本想记录她入狱前的34天，却逐渐将拍摄延伸成一场长达三年的追踪。镜头进入她的私人生活，记录她与伴侣、孩子的相处，以及她如何面对自己即将到来的命运。[^1]
+2\. 摄制组原本想记录她入狱前的34天，却逐渐将拍摄延伸成一场长达三年的追踪。镜头进入她的私人生活，记录她与伴侣、孩子的相处，以及她如何面对自己即将到来的命运。[^1]
 
-Nathan Fielder并非传统意义上的纪录片导演。他擅长将影像创作与社会实验相结合，经常“以身入局”，成为自己所设置情境的一部分。本片由他与Lance Oppenheim共同执导。
+3\. Nathan Fielder并非传统意义上的纪录片导演。他擅长将影像创作与社会实验相结合，经常“以身入局”，成为自己所设置情境的一部分。本片由他与Lance Oppenheim共同执导。
 
 <figure class="article-inline-illustration article-inline-illustration--wide">
   <img src="{{ '/assets/uploads/all-as-seen-clean/02.webp' | relative_url }}" alt="Nathan Fielder" width="1978" height="1148" loading="lazy" decoding="async">
   <figcaption>Nathan Fielder</figcaption>
 </figure>
 
-早在这部纪录片之前，就已经有根据Holmes的故事改编的电视剧《辍学生》，其中的女主角由Amanda Seyfried饰演！[^2]
+4\. 早在这部纪录片之前，就已经有根据Holmes的故事改编的电视剧《辍学生》，其中的女主角由Amanda Seyfried饰演！[^2]
 
 尽管心里早已做过“这是一部非典型纪录片”的预警，我还是为影片的“连环套”，以及“他看她看她演她”这种诡异的场景所震惊。尤为典型的是，导演请来了Amanda，以场景重现的方式，演绎纪录片中无法直接呈现、或未被镜头记录的场景。[^3] 现实中的人、扮演她的人、观看表演的人，以及观看这一切的我们，层层叠叠地进入同一部电影，也不断改变着彼此的位置。
 
