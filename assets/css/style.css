@@ -2221,20 +2221,20 @@ body.post-page .article--reading .prose > figure.article-inline-illustration--wi
 /* A quiet mix of timber, garden green and warm gray from the All as Seen stills. */
 body.post-page[data-reading-palette="woodland"] {
   --ink: #30342e;
-  --muted: #62685b;
-  --line: #cdd0c1;
-  --accent: #735039;
+  --muted: #4b5345;
+  --line: #b5b9a3;
+  --accent: #65422d;
   background:
-    linear-gradient(90deg, transparent, rgba(249,247,240,.72) 28%, rgba(249,247,240,.72) 72%, transparent),
-    radial-gradient(ellipse 85% 1100px at 0 1200px, rgba(178,153,108,.18), transparent 78%),
-    radial-gradient(ellipse 85% 1500px at 100% 3200px, rgba(124,146,114,.17), transparent 78%),
-    linear-gradient(180deg, #ede7dc 0%, #e8e6dc 26%, #e2e6dc 52%, #eee6dc 76%, #e5e7de 100%) !important;
+    linear-gradient(90deg, transparent, rgba(236,232,217,.36) 28%, rgba(236,232,217,.36) 72%, transparent),
+    radial-gradient(ellipse 85% 1100px at 0 1200px, rgba(151,120,73,.25), transparent 78%),
+    radial-gradient(ellipse 85% 1500px at 100% 3200px, rgba(105,127,90,.24), transparent 78%),
+    linear-gradient(180deg, #d7cbb5 0%, #d1ccb9 26%, #c5ceba 52%, #d9cbb7 76%, #c9cebd 100%) !important;
 }
 body.post-page[data-reading-palette="woodland"] :is(.site-main, .site-header, .site-footer) {
   background: transparent !important;
 }
 body.post-page[data-reading-palette="woodland"] .article--reading {
-  --reading-paper: #efeee5;
+  --reading-paper: #dbd5c3;
 }
 body.post-page[data-reading-palette="woodland"] .prose {
   color: #30342e !important;
@@ -2243,8 +2243,8 @@ body.post-page[data-reading-palette="woodland"] .prose :is(h2, h3) {
   color: #414a36;
 }
 body.post-page[data-reading-palette="woodland"] .prose a {
-  color: #735039;
-  text-decoration-color: rgba(115,80,57,.48);
+  color: #65422d;
+  text-decoration-color: rgba(101,66,45,.5);
 }
 body.post-page[data-reading-palette="woodland"] .article--reading .article-hero.article-hero--immersive {
   background: #34392b;
@@ -2258,14 +2258,14 @@ body.post-page[data-reading-palette="woodland"] .reading-progress__bar {
   background: #727d58;
 }
 body.post-page[data-reading-palette="woodland"] :is(.site-header, .site-footer, .footnotes, .tag-row) {
-  border-color: #cdd0c1;
+  border-color: #b5b9a3;
 }
 body.post-page[data-reading-palette="woodland"] :is(.site-footer, .back-link, .tag-row, .article-end) {
-  color: #62685b;
+  color: #4b5345;
 }
 @media (max-width: 700px) {
   body.post-page[data-reading-palette="woodland"] {
     background:
-      linear-gradient(180deg, #f0ece2 0%, #eaece2 45%, #efe9df 75%, #e8ebe1 100%) !important;
+      linear-gradient(180deg, #dcd1bc 0%, #ced5c1 45%, #ded0bb 75%, #cdd3c0 100%) !important;
   }
 }
