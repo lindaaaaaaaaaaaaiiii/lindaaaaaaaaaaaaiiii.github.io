@@ -25,7 +25,7 @@ Theranos的创始人Holmes曾试图改变血液检测行业，塑造自己作为
 
 Nathan Fielder并非传统意义上的纪录片导演。他擅长将影像创作与社会实验相结合，经常“以身入局”，成为自己所设置情境的一部分。本片由他与Lance Oppenheim共同执导。
 
-<figure class="article-inline-illustration">
+<figure class="article-inline-illustration article-inline-illustration--wide">
   <img src="{{ '/assets/uploads/all-as-seen-clean/02.webp' | relative_url }}" alt="Nathan Fielder" width="1978" height="1148" loading="lazy" decoding="async">
   <figcaption>Nathan Fielder</figcaption>
 </figure>
@@ -36,7 +36,7 @@ Nathan Fielder并非传统意义上的纪录片导演。他擅长将影像创作
 
 ## 01 预期
 
-<figure class="article-inline-illustration">
+<figure class="article-inline-illustration article-inline-illustration--wide">
   <img src="{{ '/assets/uploads/all-as-seen-clean/03.webp' | relative_url }}" alt="Holmes 与 Nathan Fielder 在客厅交谈" width="2048" height="1028" loading="lazy" decoding="async">
 </figure>
 
@@ -52,7 +52,7 @@ Nathan Fielder并非传统意义上的纪录片导演。他擅长将影像创作
 
 与此同时，Holmes与伴侣Billy Evans向摄制组开放家庭生活，让导演进入他们与孩子共同生活的空间。这种拍摄关系实际上很容易给人一种承诺：你已经来到新闻报道无法抵达的地方，接下来看到的，理应更加真实。而两人也是在这样的亲密环境中，继续申诉Holmes的清白。
 
-<figure class="article-inline-illustration">
+<figure class="article-inline-illustration article-inline-illustration--wide">
   <img src="{{ '/assets/uploads/all-as-seen-clean/04.webp' | relative_url }}" alt="镜头中的 Elizabeth Holmes" width="2048" height="1384" loading="lazy" decoding="async">
 </figure>
 
@@ -60,7 +60,7 @@ Nathan Fielder并非传统意义上的纪录片导演。他擅长将影像创作
 
 纪录片从“日常”接近Holmes，试图看到“真实的她”，或找到某种“答案”。但从头到尾，这种接近能够提供的，依然只是特定位置上的观察：从一个人的多重身份中，选取“恋人”“母亲”“女性”等身份来理解她。
 
-<figure class="article-inline-illustration">
+<figure class="article-inline-illustration article-inline-illustration--wide">
   <img src="{{ '/assets/uploads/all-as-seen-clean/05.webp' | relative_url }}" alt="Holmes 与孩子相处，摄制组在旁拍摄" width="2004" height="1126" loading="lazy" decoding="async">
 </figure>
 
@@ -72,7 +72,7 @@ Nathan Fielder并非传统意义上的纪录片导演。他擅长将影像创作
 
 ## 03 多重之“我”
 
-<figure class="article-inline-illustration">
+<figure class="article-inline-illustration article-inline-illustration--wide">
   <img src="{{ '/assets/uploads/all-as-seen-clean/06.webp' | relative_url }}" alt="坐在户外的 Holmes" width="2022" height="1352" loading="lazy" decoding="async">
 </figure>
 
@@ -82,7 +82,7 @@ Nathan Fielder并非传统意义上的纪录片导演。他擅长将影像创作
 
 纪录片常常借助的，恰恰是我们对“后台”的期待。但当摄制组进入家庭后，原本的后台也有了新的观众。一个人知道自己正在被拍摄，就可能调整说话方式、解释习惯和情绪表达。这里的“表演”未必意味着有意欺骗，它也可以是日常交往中极其普通的自我管理。我们大多数人面对镜头时，也很难完全忘记镜头的存在。
 
-<figure class="article-inline-illustration">
+<figure class="article-inline-illustration article-inline-illustration--wide">
   <img src="{{ '/assets/uploads/all-as-seen-clean/07.webp' | relative_url }}" alt="庭院中的拍摄与交谈" width="2048" height="1073" loading="lazy" decoding="async">
 </figure>
 
@@ -98,7 +98,7 @@ Nathan Fielder并非传统意义上的纪录片导演。他擅长将影像创作
 
 Amanda在影片中的出现，使这种关系更加显眼。对大多数观众而言，我们认识Holmes，本来就经过了新闻、照片、采访、电视剧等多重中介。我们以为自己在比较“本人”与“表演”，但那个用来比较的“本人”，也早已受到此前影像的塑造。
 
-<figure class="article-inline-illustration">
+<figure class="article-inline-illustration article-inline-illustration--wide">
   <img src="{{ '/assets/uploads/all-as-seen-clean/08.webp' | relative_url }}" alt="Holmes 与 Nathan Fielder 在沙发上交谈" width="2026" height="1426" loading="lazy" decoding="async">
 </figure>
 
@@ -112,7 +112,7 @@ Amanda在影片中的出现，使这种关系更加显眼。对大多数观众�
 
 一个人获得“被复杂地理解”的机会，本身就是一种并不均等的资源。有些人能够被描绘出完整的成长经历、关系和情感；另一些人则只以数字、身份或事件后果出现。前者不断获得解释的篇幅，后者甚至很难留下一个被记住的名字。这种差异影响着同情如何分配。我们通常更容易对一个已经熟悉其声音、表情与生活的人产生感情；对于那些只以群体身份出现的人，即使知道他们承受了损失，也很难形成同等具体的感受。镜头分配的不只是时间，还有被认识、被记住和被理解的机会。
 
-<figure class="article-inline-illustration">
+<figure class="article-inline-illustration article-inline-illustration--wide">
   <img src="{{ '/assets/uploads/all-as-seen-clean/09.webp' | relative_url }}" alt="围坐在餐桌旁的人们" width="2048" height="1114" loading="lazy" decoding="async">
 </figure>
 
@@ -120,7 +120,7 @@ Amanda在影片中的出现，使这种关系更加显眼。对大多数观众�
 
 我原本以为，自己会通过电影进一步认识Holmes。但看到最后，我更想追问的是，一个人到底如何获得信任，如何失去信任，又如何取得重新讲述自己的机会。而我作为观众，为什么愿意把时间和同情交给她？这份意愿，又在多大程度上受到叙事和镜头的影响？
 
-<figure class="article-inline-illustration">
+<figure class="article-inline-illustration article-inline-illustration--wide">
   <img src="{{ '/assets/uploads/all-as-seen-clean/10.webp' | relative_url }}" alt="Holmes 抱着孩子通电话" width="2048" height="1057" loading="lazy" decoding="async">
 </figure>
 

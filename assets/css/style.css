@@ -2205,3 +2205,15 @@ body.post-page .article--reading .article-hero--immersive .article-hero__content
     font-size: clamp(1.9rem, 7.5vw, 3.5rem);
   }
 }
+
+/* Match the standard article illustration width within an opted-in reading post. */
+body.post-page .article--reading .prose > figure.article-inline-illustration--wide {
+  width: min(1440px, calc(100% - 64px));
+  margin: 64px auto 76px;
+}
+@media (max-width: 700px) {
+  body.post-page .article--reading .prose > figure.article-inline-illustration--wide {
+    width: 100%;
+    margin: 36px auto 48px;
+  }
+}
