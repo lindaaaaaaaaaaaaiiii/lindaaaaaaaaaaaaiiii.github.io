@@ -6,7 +6,7 @@ date: 2026-11-29T16:44:00+08:00
 category_group: 创作
 subcategory: 影视阅读
 description: 从 Holmes 的自我呈现、纪录片的拍摄关系与观众的期待出发，追问信任如何形成，以及镜头如何分配理解与同情。
-cover: /assets/uploads/all-as-seen/01.webp
+cover: /assets/uploads/all-as-seen-clean/01.webp
 immersive_cover: true
 tags:
   - 影视评论
@@ -26,7 +26,7 @@ Theranos的创始人Holmes曾试图改变血液检测行业，塑造自己作为
 Nathan Fielder并非传统意义上的纪录片导演。他擅长将影像创作与社会实验相结合，经常“以身入局”，成为自己所设置情境的一部分。本片由他与Lance Oppenheim共同执导。
 
 <figure class="article-inline-illustration">
-  <img src="{{ '/assets/uploads/all-as-seen/02.webp' | relative_url }}" alt="Nathan Fielder" width="1080" height="627" loading="lazy" decoding="async">
+  <img src="{{ '/assets/uploads/all-as-seen-clean/02.webp' | relative_url }}" alt="Nathan Fielder" width="1978" height="1148" loading="lazy" decoding="async">
   <figcaption>Nathan Fielder</figcaption>
 </figure>
 
@@ -37,7 +37,7 @@ Nathan Fielder并非传统意义上的纪录片导演。他擅长将影像创作
 ## 01 预期
 
 <figure class="article-inline-illustration">
-  <img src="{{ '/assets/uploads/all-as-seen/03.webp' | relative_url }}" alt="Holmes 与 Nathan Fielder 在客厅交谈" width="1080" height="543" loading="lazy" decoding="async">
+  <img src="{{ '/assets/uploads/all-as-seen-clean/03.webp' | relative_url }}" alt="Holmes 与 Nathan Fielder 在客厅交谈" width="2048" height="1028" loading="lazy" decoding="async">
 </figure>
 
 最初，我最想知道的是，Holmes会如何解释自己。一个曾经成功说服投资者、媒体和公众的创业者，在失去公司、声誉与自由之后，还能让人相信什么？但随着影片推进，我开始觉得，问题也许应该再往前退一步：我们究竟为什么相信一个人？看到结尾时，我甚至开始怀疑：我还该不该相信导演，以及自己的判断力？
@@ -53,7 +53,7 @@ Nathan Fielder并非传统意义上的纪录片导演。他擅长将影像创作
 与此同时，Holmes与伴侣Billy Evans向摄制组开放家庭生活，让导演进入他们与孩子共同生活的空间。这种拍摄关系实际上很容易给人一种承诺：你已经来到新闻报道无法抵达的地方，接下来看到的，理应更加真实。而两人也是在这样的亲密环境中，继续申诉Holmes的清白。
 
 <figure class="article-inline-illustration">
-  <img src="{{ '/assets/uploads/all-as-seen/04.webp' | relative_url }}" alt="镜头中的 Elizabeth Holmes" width="1080" height="802" loading="lazy" decoding="async">
+  <img src="{{ '/assets/uploads/all-as-seen-clean/04.webp' | relative_url }}" alt="镜头中的 Elizabeth Holmes" width="2048" height="1384" loading="lazy" decoding="async">
 </figure>
 
 更吊诡的是，“日常生活”或者“私底下”，对我们都有一种莫名的吸引力。好像只要接触到对方的日常生活，就能更了解ta。我们会问：“ta平时是什么样的？”“ta私底下是什么样的？”这些问题背后，似乎藏着一个共同的假设：公开场合中的人会修饰自己，而私人生活中的人更接近本来的面貌。于是，越私密的细节，越容易被我们赋予揭示真相的价值。可一个人如何生活，与她如何解释自己的行为，终究是两个相互关联、又无法彼此替代的问题。
@@ -61,7 +61,7 @@ Nathan Fielder并非传统意义上的纪录片导演。他擅长将影像创作
 纪录片从“日常”接近Holmes，试图看到“真实的她”，或找到某种“答案”。但从头到尾，这种接近能够提供的，依然只是特定位置上的观察：从一个人的多重身份中，选取“恋人”“母亲”“女性”等身份来理解她。
 
 <figure class="article-inline-illustration">
-  <img src="{{ '/assets/uploads/all-as-seen/05.webp' | relative_url }}" alt="Holmes 与孩子相处，摄制组在旁拍摄" width="1080" height="607" loading="lazy" decoding="async">
+  <img src="{{ '/assets/uploads/all-as-seen-clean/05.webp' | relative_url }}" alt="Holmes 与孩子相处，摄制组在旁拍摄" width="2004" height="1126" loading="lazy" decoding="async">
 </figure>
 
 这些身份也并不处在完全相同的层次上。“母亲”与“恋人”涉及具体的关系和互动，“女性”则还承载着更广泛的社会期待。例如，我们往往会从母职中期待关怀、牺牲与温柔。当镜头呈现一个人与孩子相处时，观众带入的，除了个人经验，还有一套关于“母亲应该是什么样”的文化想象。
@@ -73,7 +73,7 @@ Nathan Fielder并非传统意义上的纪录片导演。他擅长将影像创作
 ## 03 多重之“我”
 
 <figure class="article-inline-illustration">
-  <img src="{{ '/assets/uploads/all-as-seen/06.webp' | relative_url }}" alt="坐在户外的 Holmes" width="1080" height="722" loading="lazy" decoding="async">
+  <img src="{{ '/assets/uploads/all-as-seen-clean/06.webp' | relative_url }}" alt="坐在户外的 Holmes" width="2022" height="1352" loading="lazy" decoding="async">
 </figure>
 
 不同的身份和行为，完全可以在同一个人身上同时成立。她可以在某些时刻表现出一个好母亲的关怀，也可以是一个善于操纵大众的骗子。当然，仅凭影片呈现的生活片段，我们甚至也无法完整判断她是否是一个“好母亲”。但至少，一个人在某段关系中表现出的温柔，不能直接证明她在其他关系中的诚实；同样，她的欺诈行为，也不要求我们否认她所有情感的真实性。
@@ -83,7 +83,7 @@ Nathan Fielder并非传统意义上的纪录片导演。他擅长将影像创作
 纪录片常常借助的，恰恰是我们对“后台”的期待。但当摄制组进入家庭后，原本的后台也有了新的观众。一个人知道自己正在被拍摄，就可能调整说话方式、解释习惯和情绪表达。这里的“表演”未必意味着有意欺骗，它也可以是日常交往中极其普通的自我管理。我们大多数人面对镜头时，也很难完全忘记镜头的存在。
 
 <figure class="article-inline-illustration">
-  <img src="{{ '/assets/uploads/all-as-seen/07.webp' | relative_url }}" alt="庭院中的拍摄与交谈" width="1080" height="566" loading="lazy" decoding="async">
+  <img src="{{ '/assets/uploads/all-as-seen-clean/07.webp' | relative_url }}" alt="庭院中的拍摄与交谈" width="2048" height="1073" loading="lazy" decoding="async">
 </figure>
 
 因此，开放一个私人空间并不能保证透明。它只能说明，我们被获准进入了另一个观察位置。我们看到的也许是一个此前未曾出现的Holmes，但仍然无法据此声称，终于看到了完整的她。
@@ -99,7 +99,7 @@ Nathan Fielder并非传统意义上的纪录片导演。他擅长将影像创作
 Amanda在影片中的出现，使这种关系更加显眼。对大多数观众而言，我们认识Holmes，本来就经过了新闻、照片、采访、电视剧等多重中介。我们以为自己在比较“本人”与“表演”，但那个用来比较的“本人”，也早已受到此前影像的塑造。
 
 <figure class="article-inline-illustration">
-  <img src="{{ '/assets/uploads/all-as-seen/08.webp' | relative_url }}" alt="Holmes 与 Nathan Fielder 在沙发上交谈" width="1080" height="760" loading="lazy" decoding="async">
+  <img src="{{ '/assets/uploads/all-as-seen-clean/08.webp' | relative_url }}" alt="Holmes 与 Nathan Fielder 在沙发上交谈" width="2026" height="1426" loading="lazy" decoding="async">
 </figure>
 
 一个更流畅、更容易理解的表演，甚至可能比现实人物更符合我们对她的认识与期待。演员能够通过动作、语气和情绪，把人物组织成一种便于理解的形象；现实中的人，却可能重复、含混、前后矛盾，无法随时提供清楚的行为动机。
@@ -113,7 +113,7 @@ Amanda在影片中的出现，使这种关系更加显眼。对大多数观众�
 一个人获得“被复杂地理解”的机会，本身就是一种并不均等的资源。有些人能够被描绘出完整的成长经历、关系和情感；另一些人则只以数字、身份或事件后果出现。前者不断获得解释的篇幅，后者甚至很难留下一个被记住的名字。这种差异影响着同情如何分配。我们通常更容易对一个已经熟悉其声音、表情与生活的人产生感情；对于那些只以群体身份出现的人，即使知道他们承受了损失，也很难形成同等具体的感受。镜头分配的不只是时间，还有被认识、被记住和被理解的机会。
 
 <figure class="article-inline-illustration">
-  <img src="{{ '/assets/uploads/all-as-seen/09.webp' | relative_url }}" alt="围坐在餐桌旁的人们" width="1080" height="588" loading="lazy" decoding="async">
+  <img src="{{ '/assets/uploads/all-as-seen-clean/09.webp' | relative_url }}" alt="围坐在餐桌旁的人们" width="2048" height="1114" loading="lazy" decoding="async">
 </figure>
 
 纪录片可以挑战这种不平等，也可能在追逐一个足够迷人的中心人物时，再次延续它。人物的复杂性值得呈现，但如果只有中心人物能够拥有复杂性，其他人始终只是故事背景，那这种“深入”本身也存在值得反思的边界。
@@ -121,7 +121,7 @@ Amanda在影片中的出现，使这种关系更加显眼。对大多数观众�
 我原本以为，自己会通过电影进一步认识Holmes。但看到最后，我更想追问的是，一个人到底如何获得信任，如何失去信任，又如何取得重新讲述自己的机会。而我作为观众，为什么愿意把时间和同情交给她？这份意愿，又在多大程度上受到叙事和镜头的影响？
 
 <figure class="article-inline-illustration">
-  <img src="{{ '/assets/uploads/all-as-seen/10.webp' | relative_url }}" alt="海岸与海浪" width="1080" height="556" loading="lazy" decoding="async">
+  <img src="{{ '/assets/uploads/all-as-seen-clean/10.webp' | relative_url }}" alt="Holmes 抱着孩子通电话" width="2048" height="1057" loading="lazy" decoding="async">
 </figure>
 
 *以上图片均来自《一切如你所见》剧照*
