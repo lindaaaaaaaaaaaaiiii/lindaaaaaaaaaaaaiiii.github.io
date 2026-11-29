@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Serif+SC:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500;600&family=Inter:wght@400;500;600;700&display=swap');
 :root{--ink:#171717;--muted:#777;--line:#e7e7e7;--paper:#fff;--soft:#f7f7f5;--accent:#9a4b36}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -2218,54 +2218,97 @@ body.post-page .article--reading .prose > figure.article-inline-illustration--wi
   }
 }
 
-/* A quiet mix of timber, garden green and warm gray from the All as Seen stills. */
+/* Large, light sans-serif reading type on a dark garden-and-timber palette. */
 body.post-page[data-reading-palette="woodland"] {
-  --ink: #30342e;
-  --muted: #4b5345;
-  --line: #b5b9a3;
-  --accent: #65422d;
-  background:
-    linear-gradient(90deg, transparent, rgba(236,232,217,.36) 28%, rgba(236,232,217,.36) 72%, transparent),
-    radial-gradient(ellipse 85% 1100px at 0 1200px, rgba(151,120,73,.25), transparent 78%),
-    radial-gradient(ellipse 85% 1500px at 100% 3200px, rgba(105,127,90,.24), transparent 78%),
-    linear-gradient(180deg, #d7cbb5 0%, #d1ccb9 26%, #c5ceba 52%, #d9cbb7 76%, #c9cebd 100%) !important;
+  --ink: #ffffff;
+  --muted: #ffffff;
+  --line: rgba(255,255,255,.2);
+  --accent: #ffffff;
+  color: #ffffff;
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-weight: 300;
+  background: linear-gradient(155deg, #242f2a 0%, #303629 45%, #28332f 75%, #252e29 100%) !important;
 }
 body.post-page[data-reading-palette="woodland"] :is(.site-main, .site-header, .site-footer) {
   background: transparent !important;
 }
 body.post-page[data-reading-palette="woodland"] .article--reading {
-  --reading-paper: #dbd5c3;
+  --reading-paper: #28332d;
+  --reading-column: min(760px, calc(100% - 48px));
 }
-body.post-page[data-reading-palette="woodland"] .prose {
-  color: #30342e !important;
+body.post-page[data-reading-palette="woodland"] .article--reading .prose {
+  color: #ffffff !important;
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: clamp(20px, 1.85vw, 24px);
+  font-weight: 300;
+  line-height: 2.05;
+  letter-spacing: .025em;
 }
-body.post-page[data-reading-palette="woodland"] .prose :is(h2, h3) {
-  color: #414a36;
+body.post-page[data-reading-palette="woodland"] :is(.prose p, .prose em, .prose strong, .prose h2, .prose h3, .prose h4, .prose a, .footnotes, .tag-row, .article-end, .back-link, .back-link .button-en, .site-footer, .wordmark, .wordmark span, .site-header nav a) {
+  color: #ffffff;
+}
+body.post-page[data-reading-palette="woodland"] .prose em {
+  font-style: normal;
+}
+body.post-page[data-reading-palette="woodland"] .prose strong {
+  font-weight: 500;
+}
+body.post-page[data-reading-palette="woodland"] .article--reading .prose > h2 {
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: clamp(27px, 2.5vw, 32px);
+  font-weight: 400;
+  line-height: 1.65;
+}
+body.post-page[data-reading-palette="woodland"] .article-hero .article-hero__content h1 {
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-weight: 300;
+}
+body.post-page[data-reading-palette="woodland"] .article--reading .prose > p:first-of-type::first-letter {
+  float: none;
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
 }
 body.post-page[data-reading-palette="woodland"] .prose a {
-  color: #65422d;
-  text-decoration-color: rgba(101,66,45,.5);
+  text-decoration-color: rgba(255,255,255,.65);
+  text-underline-offset: .22em;
+}
+body.post-page[data-reading-palette="woodland"] .prose a:hover {
+  text-decoration-color: #ffffff;
+}
+body.post-page[data-reading-palette="woodland"] .prose > .footnotes {
+  font-size: 18px;
+  line-height: 1.95;
+}
+body.post-page[data-reading-palette="woodland"] .footnotes li::marker {
+  color: #ffffff;
 }
 body.post-page[data-reading-palette="woodland"] .article--reading .article-hero.article-hero--immersive {
-  background: #34392b;
+  background: #242f2a;
 }
 body.post-page[data-reading-palette="woodland"] .article--reading .article-hero--immersive .article-hero__shade {
   background:
-    linear-gradient(to top, rgba(30,29,20,.76), transparent 65%),
-    linear-gradient(to right, rgba(36,37,23,.42), transparent 74%);
+    linear-gradient(to top, rgba(21,29,23,.82), transparent 65%),
+    linear-gradient(to right, rgba(26,33,24,.46), transparent 74%);
 }
 body.post-page[data-reading-palette="woodland"] .reading-progress__bar {
-  background: #727d58;
+  background: #d2d9c5;
 }
 body.post-page[data-reading-palette="woodland"] :is(.site-header, .site-footer, .footnotes, .tag-row) {
-  border-color: #b5b9a3;
-}
-body.post-page[data-reading-palette="woodland"] :is(.site-footer, .back-link, .tag-row, .article-end) {
-  color: #4b5345;
+  border-color: rgba(255,255,255,.2);
 }
 @media (max-width: 700px) {
-  body.post-page[data-reading-palette="woodland"] {
-    background:
-      linear-gradient(180deg, #dcd1bc 0%, #ced5c1 45%, #ded0bb 75%, #cdd3c0 100%) !important;
+  body.post-page[data-reading-palette="woodland"] .article--reading {
+    --reading-column: calc(100% - 40px);
+  }
+  body.post-page[data-reading-palette="woodland"] .article--reading .prose {
+    font-size: 20px;
+    line-height: 2;
+    letter-spacing: .015em;
+  }
+  body.post-page[data-reading-palette="woodland"] .prose > .footnotes {
+    font-size: 17px;
   }
 }
