@@ -1,5 +1,6 @@
 ---
 article_style: reading
+reading_palette: woodland
 author: Ning
 title: '《一切如你所见》：我到底要“相信”谁？'
 date: 2026-11-29T16:44:00+08:00

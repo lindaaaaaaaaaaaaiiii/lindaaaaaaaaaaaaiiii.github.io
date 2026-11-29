@@ -2217,3 +2217,55 @@ body.post-page .article--reading .prose > figure.article-inline-illustration--wi
     margin: 36px auto 48px;
   }
 }
+
+/* A quiet mix of timber, garden green and warm gray from the All as Seen stills. */
+body.post-page[data-reading-palette="woodland"] {
+  --ink: #30342e;
+  --muted: #62685b;
+  --line: #cdd0c1;
+  --accent: #735039;
+  background:
+    linear-gradient(90deg, transparent, rgba(249,247,240,.72) 28%, rgba(249,247,240,.72) 72%, transparent),
+    radial-gradient(ellipse 85% 1100px at 0 1200px, rgba(178,153,108,.18), transparent 78%),
+    radial-gradient(ellipse 85% 1500px at 100% 3200px, rgba(124,146,114,.17), transparent 78%),
+    linear-gradient(180deg, #ede7dc 0%, #e8e6dc 26%, #e2e6dc 52%, #eee6dc 76%, #e5e7de 100%) !important;
+}
+body.post-page[data-reading-palette="woodland"] :is(.site-main, .site-header, .site-footer) {
+  background: transparent !important;
+}
+body.post-page[data-reading-palette="woodland"] .article--reading {
+  --reading-paper: #efeee5;
+}
+body.post-page[data-reading-palette="woodland"] .prose {
+  color: #30342e !important;
+}
+body.post-page[data-reading-palette="woodland"] .prose :is(h2, h3) {
+  color: #414a36;
+}
+body.post-page[data-reading-palette="woodland"] .prose a {
+  color: #735039;
+  text-decoration-color: rgba(115,80,57,.48);
+}
+body.post-page[data-reading-palette="woodland"] .article--reading .article-hero.article-hero--immersive {
+  background: #34392b;
+}
+body.post-page[data-reading-palette="woodland"] .article--reading .article-hero--immersive .article-hero__shade {
+  background:
+    linear-gradient(to top, rgba(30,29,20,.76), transparent 65%),
+    linear-gradient(to right, rgba(36,37,23,.42), transparent 74%);
+}
+body.post-page[data-reading-palette="woodland"] .reading-progress__bar {
+  background: #727d58;
+}
+body.post-page[data-reading-palette="woodland"] :is(.site-header, .site-footer, .footnotes, .tag-row) {
+  border-color: #cdd0c1;
+}
+body.post-page[data-reading-palette="woodland"] :is(.site-footer, .back-link, .tag-row, .article-end) {
+  color: #62685b;
+}
+@media (max-width: 700px) {
+  body.post-page[data-reading-palette="woodland"] {
+    background:
+      linear-gradient(180deg, #f0ece2 0%, #eaece2 45%, #efe9df 75%, #e8ebe1 100%) !important;
+  }
+}
