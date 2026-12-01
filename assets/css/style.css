@@ -2386,10 +2386,11 @@ body.post-page .article .prose > .footnotes {
   }
 }
 
-/* Shared dark style for the creation, research and archive indexes. */
-body.section-page.dark-index {
+/* Shared palette for dark section pages. */
+body.section-page.dark-section {
   --paper: #202a29;
   --ink: #fff;
+  --secondary-ink: #d5dfdc;
   --muted: #fff;
   --line: rgb(255 255 255 / .2);
   --soft: #2b3936;
@@ -2398,17 +2399,17 @@ body.section-page.dark-index {
   color: var(--ink);
   color-scheme: dark;
 }
-body.dark-index :is(.site-header, .site-main, .site-footer) {
+body.dark-section :is(.site-header, .site-main, .site-footer) {
   background: transparent;
   color: var(--ink);
 }
-body.dark-index :is(.site-header, .site-footer, .page-intro, .taxonomy, .post-list li, .archive-year) {
+body.dark-section :is(.site-header, .site-footer, .page-intro, .taxonomy, .post-list li, .archive-year, .about-intro, .about-story, .about-interests, .about-approach) {
   border-color: var(--line);
 }
-body.dark-index :is(.site-header, .site-footer, .wordmark, .wordmark span, .site-header nav a, .eyebrow, .page-intro > p:last-child, .taxonomy > p:not(.eyebrow), .taxonomy h2, .post-list li > a, .post-date, .post-arrow, .post-excerpt, .post-list small, .empty-note) {
+body.dark-section :is(.wordmark, .wordmark span, .site-header nav a, .eyebrow, .page-intro > p:last-child, .taxonomy > p:not(.eyebrow), .taxonomy h2, .post-list li > a, .post-date, .post-arrow, .post-excerpt, .post-list small, .empty-note) {
   color: var(--ink);
 }
-body.dark-index .site-header nav a:hover {
+body.dark-section .site-header nav a:hover {
   text-decoration: underline;
   text-underline-offset: .3em;
 }
@@ -2475,4 +2476,32 @@ body.dark-index .archive-editorial-card > a:focus-visible {
 }
 .dark-index .archive-editorial-description {
   min-height: 0;
+}
+
+/* About page text and bookshelf surfaces on the shared dark background. */
+body.dark-section .site-main .about-page :is(h1, h2, h3, p, blockquote) {
+  color: var(--ink);
+}
+body.dark-section .about-page :is(.eyebrow, .about-intro__topics, .about-intro__topics span, .about-portrait figcaption, .about-section-marker, .about-shelf-kicker, .about-shelf-item__type, .about-shelf-item__creator, .about-shelf-item__note, .about-shelf-empty span, .about-connect__signoff span, .about-connect__footer) {
+  color: var(--secondary-ink);
+}
+body.dark-section .about-page :is(.about-shelf-cover__placeholder, .about-shelf-empty) {
+  background: var(--soft);
+  color: var(--ink);
+  border-color: var(--line);
+}
+body.dark-section .about-shelf-rail {
+  background: var(--soft);
+  border-color: var(--line);
+}
+body.dark-section .contact-email .pill {
+  color: var(--ink);
+  border-color: var(--secondary-ink);
+}
+body.dark-section .contact-email .pill:hover {
+  background: var(--soft);
+}
+body.dark-section .contact-email :is(a, button):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
 }
