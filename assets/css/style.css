@@ -2386,8 +2386,8 @@ body.post-page .article .prose > .footnotes {
   }
 }
 
-/* Creation index */
-body.section-page.creation-page {
+/* Shared dark style for the creation, research and archive indexes. */
+body.section-page.dark-index {
   --paper: #202a29;
   --ink: #fff;
   --muted: #fff;
@@ -2398,62 +2398,81 @@ body.section-page.creation-page {
   color: var(--ink);
   color-scheme: dark;
 }
-body.creation-page :is(.site-header, .site-main, .site-footer) {
+body.dark-index :is(.site-header, .site-main, .site-footer) {
   background: transparent;
-}
-body.creation-page :is(.site-header, .site-footer, .page-intro, .taxonomy, .post-list li) {
-  border-color: var(--line);
-}
-body.creation-page :is(.site-header, .site-footer, .wordmark, .wordmark span, .site-header nav a, .eyebrow, .page-intro > p:last-child, .taxonomy > p:not(.eyebrow), .taxonomy h2, .post-list li > a, .post-date, .post-arrow, .post-excerpt, .post-list small, .empty-note) {
   color: var(--ink);
 }
-body.creation-page .site-header nav a:hover {
+body.dark-index :is(.site-header, .site-footer, .page-intro, .taxonomy, .post-list li, .archive-year) {
+  border-color: var(--line);
+}
+body.dark-index :is(.site-header, .site-footer, .wordmark, .wordmark span, .site-header nav a, .eyebrow, .page-intro > p:last-child, .taxonomy > p:not(.eyebrow), .taxonomy h2, .post-list li > a, .post-date, .post-arrow, .post-excerpt, .post-list small, .empty-note) {
+  color: var(--ink);
+}
+body.dark-index .site-header nav a:hover {
   text-decoration: underline;
   text-underline-offset: .3em;
 }
-.creation-page .wordmark,
-.creation-page .site-header nav a {
+.dark-index .wordmark,
+.dark-index .site-header nav a {
   font-size: 15px;
 }
-.creation-page .wordmark span {
+.dark-index .wordmark span {
   font-size: 11px;
 }
-.creation-page .page-intro h1 {
-  color: var(--ink);
+.dark-index .page-intro h1 {
   font-size: clamp(48px, 6vw, 76px);
   font-weight: 300;
 }
-.creation-page .page-intro > p:last-child {
+.dark-index .page-intro > p:last-child {
   max-width: 46em;
   font-size: clamp(18px, 1.7vw, 23px);
   line-height: 1.9;
 }
-.creation-page .taxonomy h2 {
+.dark-index :is(.taxonomy h2, .archive-editorial-year-heading h2) {
   font-size: clamp(32px, 4vw, 48px);
   font-weight: 300;
   line-height: 1.4;
 }
-.creation-page :is(.taxonomy > p:not(.eyebrow), .post-excerpt, .empty-note) {
+.dark-index :is(.taxonomy > p:not(.eyebrow), .post-excerpt, .archive-editorial-description, .empty-note) {
   font-size: clamp(16px, 1.35vw, 19px);
   line-height: 1.85;
 }
-.creation-page .post-title {
+.dark-index :is(.post-title, .archive-editorial-card h3) {
   font-size: clamp(20px, 1.9vw, 26px);
   line-height: 1.5;
 }
-.creation-page :is(.eyebrow, .post-date, .site-footer),
-.creation-page .post-list .post-list-link small {
+.dark-index :is(.eyebrow, .post-date, .site-footer, .archive-editorial-year-heading > span, .archive-editorial-meta time, .archive-editorial-tags span),
+.dark-index .post-list .post-list-link small {
   font-size: 13px;
 }
 @media (max-width: 600px) {
-  .creation-page .post-list-main {
+  .dark-index .post-list-main {
     grid-template-columns: minmax(0, 1fr) auto;
     row-gap: 5px;
   }
-  .creation-page .post-date {
+  .dark-index .post-date {
     grid-column: 1 / -1;
   }
-  .creation-page .post-list .post-list-link :is(.post-excerpt, small) {
+  .dark-index .post-list .post-list-link :is(.post-excerpt, small) {
     margin-inline: 0;
   }
+}
+
+body.dark-index :is(.archive-editorial-year-heading h2, .archive-editorial-year-heading > span, .archive-editorial-card h3, .archive-editorial-description, .archive-editorial-meta time, .archive-editorial-tags span) {
+  color: var(--ink);
+}
+body.dark-index .archive-editorial-image {
+  background: var(--soft);
+}
+body.dark-index .archive-editorial-tags span {
+  border-color: var(--line);
+}
+body.dark-index .archive-editorial-card > a:focus-visible {
+  outline-color: var(--accent);
+}
+.dark-index .archive-editorial-meta {
+  flex-wrap: wrap;
+}
+.dark-index .archive-editorial-description {
+  min-height: 0;
 }
