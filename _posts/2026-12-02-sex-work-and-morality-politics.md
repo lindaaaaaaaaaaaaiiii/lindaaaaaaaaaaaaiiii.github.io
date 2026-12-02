@@ -32,6 +32,10 @@ tags:
 
 ## 首先，性工作争议涉及一个根本问题：社会为什么赋予“性”以特殊的道德地位？
 
+<figure class="article-inline-illustration article-inline-illustration--wide">
+  <img src="{{ '/assets/uploads/sex-work-and-morality-politics/intimacy-and-value.webp' | relative_url }}" alt="婚戒、空白价签与一枚硬币并置，背景是撕纸拼出的门框。" width="1439" height="810" loading="lazy" decoding="async">
+</figure>
+
 许多规范性文本与媒体内容中，“性”往往与爱情、亲密关系、承诺相联系。当金钱关系被纳入其中后，便可能被理解为对身体与人格尊严的贬损。但仅凭借“身体参与市场交换本身”这个理由，并不足以解释性工作为何遭到如此强烈的排斥，因为除了“性”之外，许多职业都要求人们运用身体或身体表演提供有偿服务（工人、舞蹈演员、按摩师等）。Nussbaum 对有偿身体服务的讨论正是从这里展开：我们需要辨认，对某种职业的反对，究竟基于哪些可以论证的伤害，又包含多少既有的阶级和性别偏见。[^5]这样的比较并不抹平职业差异，而是要求我们说明，哪些差异具有道德上的相关性。
 
 性之所以承载特殊的道德意义，一个重要原因是，它经常被用来区分正当与不正当的关系。<strong>Gayle Rubin</strong> 在《<em>Thinking Sex</em>》中指出，性行为受到等级化评价：某些形式会获得正常、体面与健康的地位，另一些形式则被赋予危险、失范或堕落的意义。在她考察的西方文化语境中，性经常需要借助婚姻、生育或爱情等条件获得正当化，因此对性行为的评价超出了是否自愿、是否造成伤害之外，还取决于它是否发生在社会认可的关系之中。[^6]
@@ -40,11 +44,19 @@ tags:
 
 ## 其次，同一笔交易里的道德责任，如何落到不同的人身上？
 
+<figure class="article-inline-illustration article-inline-illustration--wide">
+  <img src="{{ '/assets/uploads/sex-work-and-morality-politics/unequal-judgment.webp' | relative_url }}" alt="两张侧脸剪影并列，红色印记落在一人的纸条上，却叠在另一人的肖像上。" width="1439" height="810" loading="lazy" decoding="async">
+</figure>
+
 以男性购买、女性提供性服务的情境为例。当人们以维护婚姻和家庭秩序为由谴责性交易时，双方都可能受到指责，但指责的方式有所不同。性购买者可能被指责对伴侣不忠，人们关注的重点大部分聚焦于他做了什么、违背了什么承诺。提供性服务的女性则可能被问，她是一个什么样的人，她的品格是怎样的？Gail Pheterson 对性工作污名的分析进一步指出，这种标签的约束范围可以超出性工作者本身。当女性被怀疑有逾越性规范的行为时，即便没有发生交易，同样可能受到羞辱。[^7]一笔交易中的指责也由此影响到其他女性，让她们看到哪些行为可能使自己被视为不体面。
 
 写到这里，不出所料，本文可能会被看作是为性工作者辩护，但这也是这一议题的特殊之处，好像你必须得有或黑或白两个立场才能有资格讨论它。同样，人们把这种黑白分明的框架套在性工作者头上。当从业者谈到为何从业、怎样筛选客户，或者某种执法方式给她带来什么困难时，她的陈述很容易被曲解为替性产业辩护。于是，她是否有资格说明自己的处境，似乎取决于她所说的话是否符合外界对其处境的理解。
 
 ## 再次，当「减少性交易」和「保护性工作者」被写进同一项政策，两者之间是什么关系？
+
+<figure class="article-inline-illustration article-inline-illustration--wide">
+  <img src="{{ '/assets/uploads/sex-work-and-morality-politics/policy-and-safety.webp' | relative_url }}" alt="街区地图上的红色路径从路口延伸到偏僻小巷，电话听筒半掩在阴影中。" width="1439" height="810" loading="lazy" decoding="async">
+</figure>
 
 以惩罚购买者为例，支持这一做法的人可以同时有两个判断：（1）购买性服务助长了他们所反对的性别关系；（2）惩罚购买者有助于减少需求，从而减少从业者遭遇剥削的机会。
 
@@ -55,6 +67,10 @@ tags:
 于是，开始提出的两个问题，也有了汇合点。一个人可以希望性交易减少，同时主张保障从业者免受暴力，但在政策真正设定的过程中，这一看似合理的观点必定会出现分歧：为了减少性交易，可以要求仍在从业的人承受多大的风险？政策制定者又该如何取舍？
 
 ## 最后，谁能参与定义“保护”？
+
+<figure class="article-inline-illustration article-inline-illustration--wide">
+  <img src="{{ '/assets/uploads/sex-work-and-morality-politics/who-defines-protection.webp' | relative_url }}" alt="两位参与者隔着咨询桌平视而坐，一人对着麦克风发言，另一人认真聆听。" width="1439" height="810" loading="lazy" decoding="async">
+</figure>
 
 回到文章开头的两个问题：社会应该怎样治理性产业？社会应该怎样对待从事性工作的人？这两个问题在现实中常常被混在一起。Barbara Havelková 在 Jahnsen 和 Wagenaar 主编的论文集中援引捷克研究指出，在一些家庭法庭的案件中，「性工作者是坏母亲」的成见会被用来对当事人作出不利判断。[^10]当一段性工作经历被当作衡量母职的依据时，关于「怎样的性才算正当」的判断，也就会不可避免的影响公共机构如何介入一个人的家庭生活。
 
