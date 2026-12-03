@@ -16,7 +16,7 @@ title: 首页
         <div class="hero-media">
           <img class="hero-single-image"
                src="{% if post.cover %}{{ post.cover | relative_url }}{% else %}{{ home_settings.hero_background | default: '/assets/images/river-hero.svg' | relative_url }}{% endif %}"
-               alt="{{ post.title | escape }}"
+               alt="{{ post.cover_alt | default: post.title | escape }}"
                loading="eager">
         </div>
         <a class="hero-feature" href="{{ post.url | relative_url }}" aria-label="阅读全文：{{ post.title | escape }}">
@@ -75,7 +75,7 @@ title: 首页
               <article class="month-card">
                 <a class="month-card-link" href="{{ post.url | relative_url }}" aria-label="阅读：{{ post.title | escape }}">
                   <div class="month-card-image">
-                    <img src="{% if post.cover %}{{ post.cover | relative_url }}{% else %}{{ '/assets/images/default-cover.svg' | relative_url }}{% endif %}" alt="{{ post.title | escape }}" loading="lazy">
+                    <img src="{% if post.cover %}{{ post.cover | relative_url }}{% else %}{{ '/assets/images/default-cover.svg' | relative_url }}{% endif %}" alt="{{ post.cover_alt | default: post.title | escape }}" loading="lazy">
                     <span class="month-card-index">{{ forloop.index | prepend: '0' }} / {{ post.date | date: "%m.%d" }}</span>
                   </div>
                   <div class="month-card-content">

@@ -8,7 +8,12 @@ immersive_cover: true
 category_group: 研究与实践
 subcategory: 社会与公共议题研究
 description: 从性别污名、执法效果和当事人参与出发，讨论性交易争议中的道德判断如何影响政策，以及谁有权定义「保护」。
-cover: /assets/uploads/morality-politics-megaphone-cover.webp
+cover: /assets/uploads/morality-politics-berlin-rally.webp
+cover_alt: 柏林勃兰登堡门前，性工作者权益集会参与者举着红伞和横幅
+cover_credit: h3xtacy
+cover_source: https://commons.wikimedia.org/wiki/File:Sexarbeit_Demo_Berlin_Okt_1_2015_-_21838973786.jpg
+cover_license: CC BY 2.0
+cover_license_url: https://creativecommons.org/licenses/by/2.0/
 tags:
 - 道德政治
 - 社会政策

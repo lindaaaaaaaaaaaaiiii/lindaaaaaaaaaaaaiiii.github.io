@@ -6,7 +6,7 @@ layout: default
   {% if page.cover %}
   <section class="article-hero{% if page.immersive_cover %} article-hero--immersive{% endif %}"{% unless page.immersive_cover %} data-article-parallax{% endunless %} aria-label="{{ page.title | escape }}">
     <div class="article-hero__media"{% if page.immersive_cover %} style="--immersive-art: url('{{ page.cover | relative_url | escape }}')"{% endif %}>
-      <img class="cover article-hero__image" data-parallax-image src="{{ page.cover | relative_url }}" alt="{{ page.title | escape }}">
+      <img class="cover article-hero__image" data-parallax-image src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: page.title | escape }}">
     </div>
     <div class="article-hero__shade" aria-hidden="true"></div>
     <header class="article-header article-hero__content">
@@ -23,6 +23,9 @@ layout: default
     {% if page.subtitle %}<p class="article-subtitle">{{ page.subtitle }}</p>{% endif %}
     <div class="article-meta">{{ page.date | date: "%Y.%m.%d" }}{% if page.author %} · {{ page.author }}{% endif %}</div>
   </header>
+  {% endif %}
+  {% if page.cover and page.cover_credit %}
+  <p class="article-meta" style="margin: .75rem clamp(1rem, 5vw, 4rem) 0; text-align: right;">封面摄影：<a href="{{ page.cover_source | escape }}">{{ page.cover_credit | escape }}</a> · <a rel="license" href="{{ page.cover_license_url | escape }}">{{ page.cover_license | escape }}</a> · 网页版缩放</p>
   {% endif %}
   <div class="prose">{{ content }}</div>
   {% if page.tags.size > 0 %}<div class="tag-row">{% for tag in page.tags %}<span># {{ tag }}</span>{% endfor %}</div>{% endif %}
