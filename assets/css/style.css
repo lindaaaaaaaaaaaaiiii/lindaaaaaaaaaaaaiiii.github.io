@@ -1717,7 +1717,11 @@ body.post-page .article-hero__content .eyebrow{letter-spacing:.25em;margin-botto
 body.post-page .article-hero__content .article-meta{margin-top:34px}
 body.post-page .article-hero__caption{bottom:-52px;min-height:52px;justify-content:flex-start;padding:12px 4vw;background:transparent;color:#736d62;text-align:left;font-size:12px;backdrop-filter:none}
 body.post-page .article-hero__caption span{height:18px;background:#ad923f}
-body.post-page .prose{width:100%;max-width:none;font-size:18px;line-height:2.05;letter-spacing:.025em}
+body.post-page .prose{width:100%;max-width:none;font-size:18px;line-height:2.05;letter-spacing:.025em;text-align:left;text-align-last:left}
+body.post-page .prose p{
+  letter-spacing: normal;
+  text-wrap: pretty;
+}
 body.post-page .prose>p,
 body.post-page .prose>h2,
 body.post-page .prose>h3,
