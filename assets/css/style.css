@@ -1749,8 +1749,21 @@ body.post-page .article-hero__content h1 .story-title-sub{display:block;font-siz
 /* Consistent full-width illustration rhythm for every article. */
 body.post-page .prose>figure{width:min(1440px,calc(100% - 64px));max-width:none;margin:64px auto 76px}
 body.post-page .prose>figure img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
-body.post-page .article-inline-illustration figcaption,
+body.post-page .article-inline-illustration:not(.article-inline-illustration--documentary) figcaption,
 body.post-page .article-hero__caption{display:none}
+
+body.post-page .article-cover-caption {
+  width: min(1440px, calc(100% - 48px));
+  margin: 16px auto 32px;
+  color: var(--ink, #333);
+  font: 400 13px/1.7 var(--font-reading);
+}
+
+body.post-page .article-cover-caption a,
+body.post-page .article-inline-illustration--documentary figcaption a {
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
 body.post-page .article-hero{margin-bottom:80px}
 body.post-page .article-header--standalone{width:min(1000px,calc(100% - 48px));margin:0 auto 70px;text-align:center;padding-top:70px}
 body.post-page .article-header--standalone h1{font-size:clamp(36px,5vw,64px);line-height:1.5;text-wrap:balance}

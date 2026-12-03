@@ -10,6 +10,7 @@ subcategory: 社会与公共议题研究
 description: 从性别污名、执法效果和当事人参与出发，讨论性交易争议中的道德判断如何影响政策，以及谁有权定义「保护」。
 cover: /assets/uploads/morality-politics-berlin-rally.webp
 cover_alt: 柏林勃兰登堡门前，性工作者权益集会参与者举着红伞和横幅
+cover_caption: 2015 年，德国柏林勃兰登堡门前。参加性工作者权益集会的人们举起红伞和横幅。
 cover_credit: h3xtacy
 cover_source: https://commons.wikimedia.org/wiki/File:Sexarbeit_Demo_Berlin_Okt_1_2015_-_21838973786.jpg
 cover_license: CC BY 2.0
@@ -37,7 +38,7 @@ tags:
 
 ## 首先，性工作争议涉及一个根本问题：社会为什么赋予“性”以特殊的道德地位？
 
-<figure class="article-inline-illustration article-inline-illustration--wide">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
   <img src="{{ '/assets/uploads/sex-work-and-morality-politics/madrid-rights-rally.webp' | relative_url }}" alt="示威者举起写有「性工作是工作」的粉色横幅，人群中撑着红伞。" width="1440" height="960" loading="lazy" decoding="async">
   <figcaption>2026 年，西班牙马德里「批判骄傲」游行。参与者举起写着「性工作是工作」的横幅。<br><a href="https://commons.wikimedia.org/wiki/File:Madrid_-_Orgullo_cr%C3%ADtico_2026_-_260628_193248.jpg">Barcex</a> · <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · 网页缩放</figcaption>
 </figure>
@@ -50,7 +51,7 @@ tags:
 
 ## 其次，同一笔交易里的道德责任，如何落到不同的人身上？
 
-<figure class="article-inline-illustration article-inline-illustration--wide">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
   <img src="{{ '/assets/uploads/sex-work-and-morality-politics/london-rights-rally.webp' | relative_url }}" alt="伦敦游行参与者举起一幅要求保障性工作者权利的白色横幅。" width="1440" height="1080" loading="lazy" decoding="async">
   <figcaption>2011 年，英国伦敦 SlutWalk 游行。横幅写着「我们要求保障性工作者的权利」。<br><a href="https://commons.wikimedia.org/wiki/File:Sex_Worker_Rights_-_London_SlutWalk_2011.jpg">msmornington</a> · <a rel="license" href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · 网页缩放</figcaption>
 </figure>
@@ -61,7 +62,7 @@ tags:
 
 ## 再次，当「减少性交易」和「保护性工作者」被写进同一项政策，两者之间是什么关系？
 
-<figure class="article-inline-illustration article-inline-illustration--wide">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
   <img src="{{ '/assets/uploads/sex-work-and-morality-politics/berlin-rights-rally.webp' | relative_url }}" alt="撑红伞的示威者在柏林街头行进，前排举着反对强制登记的横幅。" width="1440" height="957" loading="lazy" decoding="async">
   <figcaption>2015 年，德国柏林。示威者以红伞和横幅表达对强制登记的反对。<br><a href="https://commons.wikimedia.org/wiki/File:Sexarbeit_Demo_Berlin_Okt_1_2015_-_21678269829.jpg">h3xtacy</a> · <a rel="license" href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · 网页缩放</figcaption>
 </figure>
@@ -76,7 +77,7 @@ tags:
 
 ## 最后，谁能参与定义“保护”？
 
-<figure class="article-inline-illustration article-inline-illustration--wide">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
   <img src="{{ '/assets/uploads/sex-work-and-morality-politics/amsterdam-rights-rally.webp' | relative_url }}" alt="黑白档案照片中，一群示威者在阿姆斯特丹街头聚集并举起横幅。" width="785" height="531" loading="lazy" decoding="async">
   <figcaption>1985 年，荷兰阿姆斯特丹。示威者走上街头，要求承认性工作者的权利。<br><a href="https://commons.wikimedia.org/wiki/File:Demonstratie_voor_rechten_prostituees_-_Demonstration_for_prostitute%27s_rights_%283333357123%29.jpg">Sjakkelien／荷兰国家档案馆</a> · <a rel="license" href="https://www.flickr.com/commons/usage/">无已知版权限制</a> · 转为 WebP</figcaption>
 </figure>
