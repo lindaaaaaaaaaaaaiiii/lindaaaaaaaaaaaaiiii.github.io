@@ -579,6 +579,7 @@ body.home-page .home-hero-carousel .hero-feature{
   background:var(--paper);
   color:var(--ink);
   border-top:4px solid var(--home-gold);
+  border-radius:clamp(18px, 3vw, 36px);
   box-shadow:0 12px 32px rgba(41,32,18,.16);
 }
 body.home-page .home-hero-carousel .hero-feature:hover{background:#fff}

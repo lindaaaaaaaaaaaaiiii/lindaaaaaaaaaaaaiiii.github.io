@@ -38,7 +38,8 @@ tags:
 ## 首先，性工作争议涉及一个根本问题：社会为什么赋予“性”以特殊的道德地位？
 
 <figure class="article-inline-illustration article-inline-illustration--wide">
-  <img src="{{ '/assets/uploads/sex-work-and-morality-politics/intimacy-and-value.webp' | relative_url }}" alt="婚戒、空白价签与一枚硬币并置，背景是撕纸拼出的门框。" width="1439" height="810" loading="lazy" decoding="async">
+  <img src="{{ '/assets/uploads/sex-work-and-morality-politics/madrid-rights-rally.webp' | relative_url }}" alt="示威者举起写有「性工作是工作」的粉色横幅，人群中撑着红伞。" width="1440" height="960" loading="lazy" decoding="async">
+  <figcaption>2026 年，西班牙马德里「批判骄傲」游行。参与者举起写着「性工作是工作」的横幅。<br><a href="https://commons.wikimedia.org/wiki/File:Madrid_-_Orgullo_cr%C3%ADtico_2026_-_260628_193248.jpg">Barcex</a> · <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · 网页缩放</figcaption>
 </figure>
 
 许多规范性文本与媒体内容中，“性”往往与爱情、亲密关系、承诺相联系。当金钱关系被纳入其中后，便可能被理解为对身体与人格尊严的贬损。但仅凭借“身体参与市场交换本身”这个理由，并不足以解释性工作为何遭到如此强烈的排斥，因为除了“性”之外，许多职业都要求人们运用身体或身体表演提供有偿服务（工人、舞蹈演员、按摩师等）。Nussbaum 对有偿身体服务的讨论正是从这里展开：我们需要辨认，对某种职业的反对，究竟基于哪些可以论证的伤害，又包含多少既有的阶级和性别偏见。[^5]这样的比较并不抹平职业差异，而是要求我们说明，哪些差异具有道德上的相关性。
@@ -50,7 +51,8 @@ tags:
 ## 其次，同一笔交易里的道德责任，如何落到不同的人身上？
 
 <figure class="article-inline-illustration article-inline-illustration--wide">
-  <img src="{{ '/assets/uploads/sex-work-and-morality-politics/unequal-judgment.webp' | relative_url }}" alt="两张侧脸剪影并列，红色印记落在一人的纸条上，却叠在另一人的肖像上。" width="1439" height="810" loading="lazy" decoding="async">
+  <img src="{{ '/assets/uploads/sex-work-and-morality-politics/london-rights-rally.webp' | relative_url }}" alt="伦敦游行参与者举起一幅要求保障性工作者权利的白色横幅。" width="1440" height="1080" loading="lazy" decoding="async">
+  <figcaption>2011 年，英国伦敦 SlutWalk 游行。横幅写着「我们要求保障性工作者的权利」。<br><a href="https://commons.wikimedia.org/wiki/File:Sex_Worker_Rights_-_London_SlutWalk_2011.jpg">msmornington</a> · <a rel="license" href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · 网页缩放</figcaption>
 </figure>
 
 以男性购买、女性提供性服务的情境为例。当人们以维护婚姻和家庭秩序为由谴责性交易时，双方都可能受到指责，但指责的方式有所不同。性购买者可能被指责对伴侣不忠，人们关注的重点大部分聚焦于他做了什么、违背了什么承诺。提供性服务的女性则可能被问，她是一个什么样的人，她的品格是怎样的？Gail Pheterson 对性工作污名的分析进一步指出，这种标签的约束范围可以超出性工作者本身。当女性被怀疑有逾越性规范的行为时，即便没有发生交易，同样可能受到羞辱。[^7]一笔交易中的指责也由此影响到其他女性，让她们看到哪些行为可能使自己被视为不体面。
@@ -60,7 +62,8 @@ tags:
 ## 再次，当「减少性交易」和「保护性工作者」被写进同一项政策，两者之间是什么关系？
 
 <figure class="article-inline-illustration article-inline-illustration--wide">
-  <img src="{{ '/assets/uploads/sex-work-and-morality-politics/policy-and-safety.webp' | relative_url }}" alt="街区地图上的红色路径从路口延伸到偏僻小巷，电话听筒半掩在阴影中。" width="1439" height="810" loading="lazy" decoding="async">
+  <img src="{{ '/assets/uploads/sex-work-and-morality-politics/berlin-rights-rally.webp' | relative_url }}" alt="撑红伞的示威者在柏林街头行进，前排举着反对强制登记的横幅。" width="1440" height="957" loading="lazy" decoding="async">
+  <figcaption>2015 年，德国柏林。示威者以红伞和横幅表达对强制登记的反对。<br><a href="https://commons.wikimedia.org/wiki/File:Sexarbeit_Demo_Berlin_Okt_1_2015_-_21678269829.jpg">h3xtacy</a> · <a rel="license" href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · 网页缩放</figcaption>
 </figure>
 
 以惩罚购买者为例，支持这一做法的人可以同时有两个判断：（1）购买性服务助长了他们所反对的性别关系；（2）惩罚购买者有助于减少需求，从而减少从业者遭遇剥削的机会。
@@ -74,7 +77,8 @@ tags:
 ## 最后，谁能参与定义“保护”？
 
 <figure class="article-inline-illustration article-inline-illustration--wide">
-  <img src="{{ '/assets/uploads/sex-work-and-morality-politics/who-defines-protection.webp' | relative_url }}" alt="两位参与者隔着咨询桌平视而坐，一人对着麦克风发言，另一人认真聆听。" width="1439" height="810" loading="lazy" decoding="async">
+  <img src="{{ '/assets/uploads/sex-work-and-morality-politics/amsterdam-rights-rally.webp' | relative_url }}" alt="黑白档案照片中，一群示威者在阿姆斯特丹街头聚集并举起横幅。" width="785" height="531" loading="lazy" decoding="async">
+  <figcaption>1985 年，荷兰阿姆斯特丹。示威者走上街头，要求承认性工作者的权利。<br><a href="https://commons.wikimedia.org/wiki/File:Demonstratie_voor_rechten_prostituees_-_Demonstration_for_prostitute%27s_rights_%283333357123%29.jpg">Sjakkelien／荷兰国家档案馆</a> · <a rel="license" href="https://www.flickr.com/commons/usage/">无已知版权限制</a> · 转为 WebP</figcaption>
 </figure>
 
 回到文章开头的两个问题：社会应该怎样治理性产业？社会应该怎样对待从事性工作的人？这两个问题在现实中常常被混在一起。Barbara Havelková 在 Jahnsen 和 Wagenaar 主编的论文集中援引捷克研究指出，在一些家庭法庭的案件中，「性工作者是坏母亲」的成见会被用来对当事人作出不利判断。[^10]当一段性工作经历被当作衡量母职的依据时，关于「怎样的性才算正当」的判断，也就会不可避免的影响公共机构如何介入一个人的家庭生活。
