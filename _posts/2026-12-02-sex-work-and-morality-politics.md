@@ -31,7 +31,7 @@ tags:
 
 这种争议其实颇具政治含义。性工作不光涉及“见不得人”、“非道德”的性爱方式，还挑战了亲密关系与婚姻市场、个人选择与结构性约束之间的既有区分。经济学家 Lena Edlund 和 Evelyn Korn 提出过一种婚姻市场解释。她们的模型假定，从事性工作可能使部分女性失去婚姻机会，因此性工作的收入需要补偿这部分婚姻损失。[^2] 这个模型把职业污名可能带来的经济代价直接摆到台面上，但它的解释取决于模型对婚姻机会和收入的设定。
 
-<figure class="article-inline-illustration article-inline-illustration--documentary">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
   <img src="{{ '/assets/uploads/sex-work-and-morality-politics/amsterdam-rights-rally.webp' | relative_url }}" alt="黑白档案照中，示威者在阿姆斯特丹街头举起横幅。" width="785" height="531" loading="lazy" decoding="async">
   <figcaption>1985 年，荷兰阿姆斯特丹。示威者走上街头，要求承认性工作者的权利。<br><a href="https://www.flickr.com/photos/nationaalarchief/3333357123">Sjakkelien／荷兰国家档案馆</a></figcaption>
 </figure>
@@ -44,14 +44,14 @@ tags:
 
 ## 01 首先，性工作争议涉及一个根本问题：社会为什么赋予“性”以特殊的道德地位？
 
-<figure class="article-inline-illustration article-inline-illustration--documentary">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
   <img src="{{ '/assets/uploads/sex-work-and-morality-politics/madrid-rights-rally.webp' | relative_url }}" alt="街头游行的参与者撑红伞，并举着一幅紫红色横幅。" width="1440" height="960" loading="lazy" decoding="async">
-  <figcaption>2026 年，西班牙马德里「批判骄傲」游行，参与者举起写着「性工作是工作」的横幅。<br><a href="https://commons.wikimedia.org/wiki/File:Madrid_-_Orgullo_cr%C3%ADtico_2026_-_260628_193248.jpg">摄影：Barcex／Wikimedia Commons</a> · <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · 网页版缩放</figcaption>
+  <figcaption>2026 年，西班牙马德里「批判骄傲」游行，参与者举起写着「性工作是工作」的横幅。<br><a href="https://commons.wikimedia.org/wiki/File:Madrid_-_Orgullo_cr%C3%ADtico_2026_-_260628_193248.jpg">摄影：Barcex／Wikimedia Commons</a> · <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
 </figure>
 
 许多规范性文本与媒体内容中，“性”往往与爱情、亲密关系、承诺相联系。当金钱关系被纳入其中后，便可能被理解为对身体与人格尊严的贬损。但仅凭借“身体参与市场交换本身”这个理由，并不足以解释性工作为何遭到如此强烈的排斥，因为除了“性”之外，许多职业都要求人们运用身体或身体表演提供有偿服务（工人、舞蹈演员、按摩师等）。Nussbaum 对有偿身体服务的讨论正是从这里展开：我们需要辨认，对某种职业的反对，究竟基于哪些可以论证的伤害，又包含多少既有的阶级和性别偏见。[^5]这样的比较并不抹平职业差异，而是要求我们说明，哪些差异具有道德上的相关性。
 
-<figure class="article-inline-illustration article-inline-illustration--documentary">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
   <img src="{{ '/assets/uploads/sex-work-and-morality-politics/thinking-sex-title.webp' | relative_url }}" alt="Gayle Rubin 的 Thinking Sex 题名及作者署名。" width="1028" height="532" loading="lazy" decoding="async">
   <figcaption>Gayle Rubin《Thinking Sex》1984 年原版题名</figcaption>
 </figure>
@@ -62,7 +62,7 @@ tags:
 
 ## 02 其次，同一笔交易里的道德责任，如何落到不同的人身上？
 
-<figure class="article-inline-illustration article-inline-illustration--documentary">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
   <img src="{{ '/assets/uploads/sex-work-and-morality-politics/whore-stigma-title.webp' | relative_url }}" alt="Gail Pheterson 的 The Whore Stigma 题名及作者署名。" width="1120" height="380" loading="lazy" decoding="async">
   <figcaption>《The Whore Stigma》原刊题名与作者署名</figcaption>
 </figure>
@@ -71,7 +71,7 @@ tags:
 
 提供性服务的女性则更可能被问，她是一个什么样的人，她的品格是怎样的。Gail Pheterson 对性工作污名的分析进一步指出，这种标签的约束范围可以超出性工作者本身。当女性被怀疑有逾越性规范的行为时，即便没有发生交易，同样可能受到羞辱。[^7]一笔交易中的指责也由此影响到其他女性，让她们看到哪些行为可能使自己被视为不体面，进而担忧被附着“婊子”、“妓女”等污名之词。
 
-<figure class="article-inline-illustration article-inline-illustration--documentary">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
   <img src="{{ '/assets/uploads/sex-work-and-morality-politics/stigma-protest.webp' | relative_url }}" alt="红伞下，示威者举起反对污名、暴力和排斥的标语。" width="1080" height="720" loading="lazy" decoding="async">
   <figcaption>图片转引自 Maria，<a href="https://medium.com/inequality/the-stigma-of-sex-work-and-why-it-should-not-exist-a174f43b9694">《The Stigma of Sex Work》</a>，inequality（Medium），2016 年 11 月 4 日。</figcaption>
 </figure>
@@ -84,9 +84,9 @@ tags:
 
 ## 03 再次，当「减少性交易」和「保护性工作者」被写进同一项政策，两者之间是什么关系？
 
-<figure class="article-inline-illustration article-inline-illustration--documentary">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
   <img src="{{ '/assets/uploads/sex-work-and-morality-politics/berlin-rights-rally.webp' | relative_url }}" alt="柏林街头的示威者撑着红伞，前排举起反对强制登记的横幅。" width="1440" height="957" loading="lazy" decoding="async">
-  <figcaption>2015 年 10 月 1 日，德国柏林。示威者举起红伞和横幅，反对拟议中的性工作者强制登记制度。<br><a href="https://commons.wikimedia.org/wiki/File:Sexarbeit_Demo_Berlin_Okt_1_2015_-_21678269829.jpg">摄影：h3xtacy／Flickr</a> · <a rel="license" href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · 网页版缩放</figcaption>
+  <figcaption>2015 年 10 月 1 日，德国柏林。示威者举起红伞和横幅，反对拟议中的性工作者强制登记制度。<br><a href="https://commons.wikimedia.org/wiki/File:Sexarbeit_Demo_Berlin_Okt_1_2015_-_21678269829.jpg">摄影：h3xtacy／Flickr</a> · <a rel="license" href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></figcaption>
 </figure>
 
 以惩罚购买者为例，支持这一做法的人可以同时有两个判断：（1）购买性服务助长了他们所反对的性别关系；（2）惩罚购买者有助于减少需求，从而减少从业者遭遇剥削的机会。
@@ -101,7 +101,7 @@ tags:
 
 ## 04 最后，谁能参与定义“保护”？
 
-<figure class="article-inline-illustration article-inline-illustration--documentary">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
   <img src="{{ '/assets/uploads/sex-work-and-morality-politics/european-parliament-discussion.webp' | relative_url }}" alt="欧洲性工作者权利联盟报道的标题及欧洲议会专题讨论现场。" width="1080" height="441" loading="lazy" decoding="async">
   <figcaption>2023 年 12 月 7 日，欧洲议会举办「改善性工作者的健康状况」专题讨论。<br>图片来源：欧洲性工作者权利联盟（European Sex Workers’ Rights Alliance），<a href="https://www.eswalliance.org/towards_improved_health_outcomes_s_workers_return_to_the_european_parliament">《Towards Improved Health Outcomes: sex workers return to the European Parliament》</a>，2023 年 12 月 8 日。</figcaption>
 </figure>
